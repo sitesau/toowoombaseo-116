@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1080,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-116",
+  "project": "seo-services-toowoomba-budget-tips-4533a56b7094a2e5f6dab6e59322",
+  "parent_t1_ref": "toowoombaseo-159",
+  "node_role": "feeder",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba budget tips",
+  "intended_url": "https://sites-e470-2.web.app/seo-services-toowoomba-budget-tips-4533a56b7094a2e5f6dab6e59322/",
+  "tier": "T2",
+  "writeback_nonce": "a51b885129ebe932",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-toowoomba-faq-6277a6c3594f079798c34c2a79560b8aa909/",
+      "anchor": "Seo Services Toowoomba Faq: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
